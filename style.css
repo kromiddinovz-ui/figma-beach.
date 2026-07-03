@@ -4,28 +4,28 @@
     box-sizing: border-box;
     font-family: sans-serif;
 }
-.hero {
+.home {
     width: 1440px;
     height: 800px;
     background-image: url('./assets/jumbotron-img\ 1.png');
     color: #ffffff;
     margin-bottom: 50px;
 }
-.hero__nav {
+.home__nav {
     display: flex;
     padding: 30px 40px;
 }
-.hero__nav ul {
+.home__nav ul {
     display: flex;
     gap: 30px;
     padding-left: 960px;
     list-style: none;
 }
-.hero__nav a{
+.home__nav a{
     text-decoration: none;
     color: white;
 }
-.hero__content {
+.home__content {
     display: flex;
     justify-content: center;
     align-items: center;    
@@ -36,11 +36,11 @@
     font-family: 'ReadexPro';
     src: url('./fonts/static/ReadexPro-Regular.ttf');
 }
-.hero__content h1 {
+.home__content h1 {
     font-family: 'ReadexPro';
     font-size: 60px;
 }
-.hero__icon {
+.home__icon {
     display: flex;
      display: flex;
     justify-content: center;
@@ -48,7 +48,7 @@
     padding-top: 10px;
     gap: 14px;
 }
-.hero__content a {
+.home__content a {
     background-color: #2B6F3E;
     width: 90px;
     height: 38px;
